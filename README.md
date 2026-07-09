@@ -7,8 +7,7 @@ Sou desenvolvedor focado em **Automação de Processos**, **Engenharia de Dados 
 ### 🛠️ Stack Técnica & Competências
 
 *   **Linguagens & Automação:** Python (focado em automação de rotinas e scripts de backend).
-*   **Engenharia de Dados & Scraping:** Extração de dados estruturados na web (BeautifulSoup, Selenium, Requests) e manipulação/tratamento de grandes volumes de dados com Pandas.
-*   **Produtividade & Integrações:** Desenvolvimento de macros avançadas em Excel VBA, automação de dashboards corporativos e integração de APIs de mensageria (como WhatsApp Business API).
+*   **Produtividade & Integrações:** Desenvolvimento de macros avançadas em Excel VBA e CorelDraw VBA, automação de dashboards corporativos e integração de APIs.
 *   **Controle & Fluxo:** Versionamento de código com Git/GitHub e modelagem de processos lógicos.
 
 ---
